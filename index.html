@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أجمل نجاح ❤️</title>
+    
+    <!-- Elegant Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Animations -->
+    <div class="bg-animations">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        <div class="particles-container" id="particles-container"></div>
+    </div>
+
+    <!-- Music Elements -->
+    <audio id="bgMusic" src="Bg-music.mp3" loop preload="auto"></audio>
+    
+    <div id="music-fallback" class="hidden">
+        <p>دوسي هنا عشان نكمل الحكاية ❤️</p>
+        <button id="start-music-btn" class="btn-elegant">ابدئي ❤️</button>
+    </div>
+
+    <button id="music-control" class="music-control hidden" aria-label="Toggle Music">
+        <span class="music-icon">♫</span>
+    </button>
+
+    <!-- Password Screen -->
+    <section id="password-screen" class="fullscreen-section">
+        <div class="password-container">
+            <h1 class="elegant-title">في حاجة صغيرة مستنياكي جوا...</h1>
+            <p class="elegant-subtitle">بس الأول لازم تدخلي كلمة السر ❤️</p>
+            <div class="input-group">
+                <input type="text" id="password-input" placeholder="كلمة السر..." autocomplete="off">
+                <button id="password-submit" class="btn-elegant">دخول</button>
+            </div>
+            <p id="password-error" class="error-msg hidden">لأ يا حبيبتي... جربي تاني ❤️</p>
+        </div>
+    </section>
+
+    <!-- Main Website Content (Hidden initially) -->
+    <main id="main-content" class="hidden">
+        
+        <!-- Opening Cinematic -->
+        <section id="opening-screen" class="fullscreen-section cinematic">
+            <h2 class="reveal-text stagger-1">النهارده مش يوم عادي...</h2>
+            <h2 class="reveal-text stagger-2">النهارده يوم بنحتفل بإنسانة أنا فخور بيها أوي.</h2>
+            <h1 class="reveal-text stagger-3 hero-accent">مبروك يا حبيبتي ❤️</h1>
+            <button id="continue-btn" class="btn-elegant reveal-text stagger-4">كملي...</button>
+        </section>
+
+        <!-- The Experience (Hidden until continue button is clicked) -->
+        <div id="the-experience" class="hidden">
+            
+            <!-- Hero Section -->
+            <section class="section-padding content-section">
+                <h2 class="section-title reveal-element">مبروك يا أجمل نجاح ❤️</h2>
+                <div class="hero-text-box reveal-element">
+                    <p class="highlight-text">بس الحقيقة... أنا مش فخور بالنتيجة بس،<br>أنا فخور بيكي إنتي.</p>
+                    <p>أنا شايف تعبك. شايف خوفك. شايف كل مرة حاولتي. وشايف قد إيه إنتي تستاهلي الفرحة دي.</p>
+                </div>
+            </section>
+
+            <!-- Proud Cards -->
+            <section class="section-padding bg-soft">
+                <h2 class="section-title reveal-element">عارفة أنا فخور بيكي ليه؟</h2>
+                <div class="cards-grid">
+                    <div class="proud-card reveal-element"><span class="card-num">01</span><p>عشان عمرك ما استسلمتي.</p></div>
+                    <div class="proud-card reveal-element delay-1"><span class="card-num">02</span><p>عشان حتى وإنتي خايفة... كملتي.</p></div>
+                    <div class="proud-card reveal-element delay-2"><span class="card-num">03</span><p>عشان كل تعبك في الآخر اتحول لفرحة.</p></div>
+                    <div class="proud-card reveal-element"><span class="card-num">04</span><p>وعشان إنتي دايمًا بتخليني أشوف فيكي حاجة أكبر من أي رقم.</p></div>
+                    <div class="proud-card reveal-element delay-1"><span class="card-num">05</span><p>وعشان نجاحك بالنسبالي مش مجرد مجموع.</p></div>
+                    <div class="proud-card reveal-element delay-2"><span class="card-num">06</span><p>نجاحك حتة من فرحتك اللي أنا بحب أشوفها.</p></div>
+                </div>
+            </section>
+
+            <!-- Good Omen Section -->
+            <section class="section-padding content-section">
+                <h2 class="section-title amiri-title reveal-element">"من ساعة ما دخلتي حياتي...<br>وشك حلو عليا في كل حاجة."</h2>
+                <div class="text-cascade reveal-element">
+                    <p>مش عارف أقولك إزاي وجودك فرق معايا.</p>
+                    <p>حاجات كتير اتغيرت فيا من غير ما أحس.</p>
+                    <p>بقيت أشوف الدنيا بشكل مختلف.</p>
+                    <p>بقي عندي حد نفسي أشوفه مبسوط. حد نجاحه بيفرحني.</p>
+                    <p>حد زعله يفرق معايا.</p>
+                    <p class="hero-accent">وحد وجوده لوحده بيخليني حاسس إن الدنيا أحن.</p>
+                </div>
+            </section>
+
+            <!-- Timeline -->
+            <section class="section-padding bg-soft">
+                <h2 class="section-title reveal-element">ومن أول ما دخلتي حياتي...</h2>
+                <div class="timeline">
+                    <div class="timeline-item reveal-element">
+                        <div class="timeline-date" id="config-date">22 / 11 / 2023</div>
+                        <div class="timeline-content"><p>اليوم اللي بدأت فيه حكايتنا.</p></div>
+                    </div>
+                    <div class="timeline-item reveal-element">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content"><p>الأيام اللي عرفنا فيها بعض أكتر.</p></div>
+                    </div>
+                    <div class="timeline-item reveal-element">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content"><p>كل ضحكة وكل خناقة واتصلحت.</p></div>
+                    </div>
+                    <div class="timeline-item reveal-element">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content"><p>كل لحظة حلوة، وكل مرة اخترنا بعض.</p></div>
+                    </div>
+                    <div class="timeline-item reveal-element timeline-end">
+                        <div class="timeline-dot heart-dot">❤️</div>
+                        <div class="timeline-content"><p class="hero-accent">والحكاية لسه مكملة...</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Letter Section -->
+            <section class="section-padding content-section">
+                <h2 class="section-title reveal-element">بس قبل ما تفرحي بالهدية... لازم أقولك حاجة.</h2>
+                
+                <div class="letter-container">
+                    <div class="chapter reveal-element">
+                        <p>بصي عايز اقول كام حاجه رساله مهمه لازم تعرفيها.</p>
+                        <p>أنا عايز أقولك إن أي نجاح إنتي بتعمليه أنا مش بعتبره عادي، ولا بقول إنها متعودة على النجاح وخلاص.</p>
+                        <p>أنا كنت بهزر معاكي عشان كنت عاملك مفاجأة، آه اتأخرت شوية عما أعملها، بس والله كنت بعملها.</p>
+                    </div>
+
+                    <div class="chapter reveal-element">
+                        <p>هقولك من الأول...</p>
+                        <p>من ساعة ما رجعت من السفر وأنا قاعد بدورلك على هدية حلوة تليق بيكي.</p>
+                        <p>نزلت محلات كتير، كنت عايز أجبلك بلوزة أو قميص شكله حلو، ومن تخيلي كنت شايف إنه هيبقى حلو عليكي.</p>
+                        <p>ونزلت ودورت، وحسيت إن مفيش حاجة حلوة في المحلات أو مفيش حاجة شدتني.</p>
+                    </div>
+
+                    <div class="chapter reveal-element">
+                        <p>فضلت محتار شوية.</p>
+                        <p>قولت أجيبلك بيرفيوم، بس حسيت إنها حاجة كليشيه أوي.</p>
+                        <p>أنا عايز أجبلك حاجة حلوة تفضل معاكي على طول، حاجة متخلصش بعد فترة.</p>
+                    </div>
+
+                    <div class="chapter reveal-element">
+                        <p>فقعدت أفكر... وأفكر...</p>
+                        <p>لحد ما من فترة كنت بكلمك وإنتي في The Space، وكنتي بتسألي عن شنطة بينك وقلتيلي إنها خلصت.</p>
+                        <p>فقلت طيب ما أجيبلك شنطة حلوة وشياكة.</p>
+                        <p>قعدت أدور كتير، ونزلت Deja Vu، ولقيت برضو مش الحاجة اللي في دماغي.</p>
+                    </div>
+
+                    <div class="chapter reveal-element">
+                        <p>وقعدت أدور...</p>
+                        <p>لحد ما لقيت شنطة حلوة أوي قدامي بالصدفة.</p>
+                        <p>وأول ما شوفتها حسيت إنها هتبقى حلوة عليكي أوي.</p>
+                        <p>فطلبتها وعملت الأوردر، والمفروض إنها توصلك يوم 13 أو 14 بالكتير، عشان التوصيل من 5 لـ 7 أيام.</p>
+                    </div>
+
+                    <!-- Visual Highlight Break -->
+                    <div class="highlight-card reveal-element">
+                        <h3 class="amiri-title">أنا مش بعاتبك عشان زعلان منك...<br>أنا بعاتبك عشان إنتي غالية عليا.</h3>
+                        <p>واللي غالي علينا بنحاول نعاتبه.</p>
+                    </div>
+
+                    <div class="chapter reveal-element">
+                        <p>المهم...</p>
+                        <p>جيتي حضرتك حكمتي عليا يوم 11 بليل وإحنا قاعدين سوا، وزعلتي إني محتفلتش معاكي بنجاحك.</p>
+                        <p>ما أنا في هدية في دماغي لازم أجيبها.</p>
+                        <p>أنا مش زعلان من إنك زعلتي. أنا زعلان من كلامك وقت الزعل.</p>
+                    </div>
+
+                    <div class="chapter reveal-element">
+                        <p>عارفة إن وقت العصبية الواحد ممكن يقول كلام قاسي، بس أنا قولتلك قبل كده كل مرة بنزعل من بعض، بلاش كلام قاسي بيكسر اللي جوا الواحد.</p>
+                        <p>يعني مثلًا... إحنا لو متخانقين وأنا قولتلك كلام قاسي، إنتي هتتضايقي مني أوي وهتقوليلي: "مش متعودة منك تقسى عليا كده."</p>
+                        <p>فأنا عندي نفس الشعور. مينفعش نعمل في بعض كده وقت الزعل.</p>
+                    </div>
+
+                    <div class="chapter reveal-element">
+                        <p>وكوني بعاتبك دلوقتي، فأنا بعاتبك محبة، مش زعلان منك.</p>
+                        <p>وبلاش بعد فترة تقوليلي برضو: "ما أنا مبرضاش أتكلم عشان إنت تزعل." ده مينفعش.</p>
+                        <p>إنتي ممكن تزعلي مني، وممكن تقوليلي إنك متضايقة، وممكن نتكلم في كل حاجة. بس بلاش نقسى على بعض ونقول كلام وحش.</p>
+                    </div>
+
+                    <div class="chapter reveal-element">
+                        <p>وفي كلمة غيظاني لحد دلوقتي...</p>
+                        <p>"أنا مش عيل صغير عشان تقوليلي اتقمص زي ما تتقمص."</p>
+                        <p>هو الزعل بقى قمص؟ أنا عمري ما اعتبرت زعلك مني قمصة أو أي حاجة. فبلاش كده.</p>
+                    </div>
+
+                    <div class="chapter reveal-element">
+                        <p>المهم...</p>
+                        <p>أنا عايزك تعرفي بس إن أنا بحبك. وعمري ما هتفه من نجاح إنتي بتوصليله، وإنتي عارفة ده كويس.</p>
+                        <p>فاكرة لما كنتي عايزة ترمي شهاداتك وأنا قولتلك: "لا، حتى لو مش فارقين معاكي، هما فارقين معايا أنا."</p>
+                    </div>
+
+                    <div class="chapter reveal-element final-chapter">
+                        <p>فحقك عليا لو اتأخرت.</p>
+                        <p>بس والله كنت بدور عشان عايز حاجة حلوة تليق بمعزتك عندي.</p>
+                        <h3 class="hero-accent">بعشقك.</h3>
+                    </div>
+                </div>
+            </section>
+
+           <!-- Gift Reveal -->
+<section class="section-padding bg-soft gift-section">
+    <h2 class="section-title reveal-element">بس كفاية كلام بقى...</h2>
+    <p class="elegant-subtitle reveal-element">فاكرة الهدية اللي كنت مستنيها؟</p>
+    
+    <div class="gift-container reveal-element">
+        <button id="reveal-gift-btn" class="btn-elegant">افتحي هديتك 🎁</button>
+        
+        <div id="gift-content" class="hidden">
+            <div class="gift-image-placeholder">
+                <img src="assets/gift.png" alt="Your Gift" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <div class="placeholder-text" style="display: none;">🎁<br>الهدية في الشنطة</div>
+            </div>
+            <p class="gift-msg amiri-title">دي حاجة صغيرة أوي قدام معزتك عندي.<br>بس اخترتها مخصوص عشان شوفتها وافتكرتك.</p>
+        </div>
+    </div>
+</section>
+
+            <!-- Success Celebration -->
+            <section class="section-padding content-section">
+                <h2 class="section-title reveal-element">نجاحك يستاهل يتعمله يوم كامل ❤️</h2>
+                <div class="stats-grid">
+                    <div class="stat-card reveal-element">
+                        <span class="stat-label">المجموع</span>
+                        <span class="stat-value" id="config-score">0</span>
+                    </div>
+                    <div class="stat-card reveal-element delay-1">
+                        <span class="stat-label">النسبة</span>
+                        <span class="stat-value" id="config-percentage">0%</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Progressive Reveal -->
+            <section class="section-padding bg-soft progressive-section">
+                <h2 class="section-title amiri-title reveal-element">لو كنتي تعرفي إنتي غالية عندي قد إيه...</h2>
+                <div class="progressive-list">
+                    <p class="reveal-element">كنتِ هتعرفي ليه نجاحك بيفرق معايا.</p>
+                    <p class="reveal-element">كنتِ هتعرفي ليه زعلك بيوجعني.</p>
+                    <p class="reveal-element">كنتِ هتعرفي ليه فرحتك بتفرحني.</p>
+                    <p class="reveal-element highlight-text">وكنتِ هتعرفي ليه أنا دايمًا نفسي أشوفك أحسن وأحسن.</p>
+                </div>
+            </section>
+
+            <!-- Apology -->
+            <section class="section-padding content-section">
+                <h2 class="section-title reveal-element">وحاجة أخيرة...</h2>
+                <div class="text-cascade reveal-element">
+                    <p>لو في يوم قصرت معاكي...</p>
+                    <p>لو زعلتك...</p>
+                    <p>لو اتأخرت...</p>
+                    <p>لو معرفتش أوصل لك قد إيه إنتي مهمة عندي...</p>
+                    <p class="amiri-title highlight-text">حقك عليا.</p>
+                    <p>أنا مش كامل، بس بحاول أكون الشخص اللي تستاهليه.</p>
+                </div>
+            </section>
+
+            <!-- Interactive Heart Section -->
+            <section class="section-padding interactive-heart-section">
+                <div class="heart-container reveal-element" id="interactive-heart">
+                    <div class="pulsing-heart">❤️</div>
+                    <p class="click-hint">دوسي على القلب</p>
+                </div>
+                <p id="heart-message" class="amiri-title heart-msg-text"></p>
+            </section>
+
+            <!-- Finale -->
+            <section class="section-padding final-section">
+                <div class="final-cascade">
+                    <h3 class="reveal-element">أنا فخور بيكي.</h3>
+                    <h3 class="reveal-element delay-1">بحبك.</h3>
+                    <h3 class="reveal-element delay-2">وبحب أشوفك ناجحة.</h3>
+                    <h3 class="reveal-element delay-1">وبحب أشوفك مبسوطة.</h3>
+                    <h3 class="reveal-element delay-2">وبحب إنك في حياتي.</h3>
+                    <h1 class="hero-accent reveal-element">بعشقك ❤️</h1>
+                    <p class="reveal-element">وإن شاء الله كل نجاح جاي هنحتفل بيه سوا.</p>
+                </div>
+
+                <div class="finale-button-container reveal-element">
+                    <button id="final-love-btn" class="btn-elegant huge-btn">اضغطي هنا لو بتحبيني ❤️</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Final Fullscreen Overlay -->
+    <div id="final-overlay" class="hidden">
+        <div id="final-particles"></div>
+        <h1 class="final-overlay-text amiri-title">وأنا كمان بحبك أكتر مما الكلام يقدر يوصف.</h1>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
